@@ -8,9 +8,9 @@
 - Tianchen -- [Song Emperor Teaching Drawing](https://comfortable-drink-522.notion.site/Blog-9-4229066e2c7880aca5f8e305c1a2a843?source=copy_link)
 - Richard --
 - Ran -- [Treasure Hunt](https://app.notion.com/p/Final-Proposal-423c2894908d803ca472cc409018d92d?source=copy_link)
-- Jua --
+- Jua -- [In Case I Forget](https://app.notion.com/p/Final-Project-Proposal-In-Case-I-Forget-4296da1aec628062a638d775330037f8)
 - Sammy --
-- Sol --
+- Sol -- 
 - Joey -- [A Random Piece of Earth](https://docs.google.com/presentation/d/1qs1SukwvS_A94nTTjkijU9u-tAL1ZXIWIM9oTSzEWPE/edit?usp=sharing)
 - Seeha -- [What Is -?](https://app.notion.com/p/Final-Project-Proposal-400ff69c6b358060a994cfbc805aa4b1?source=copy_link)
 - Yukuan -- [Bu San](https://app.notion.com/p/Final-Project-Proposal-Yukuan-Ge-42270ff9c538804da8cede1e655b1428?source=copy_link)
