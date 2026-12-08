@@ -3,10 +3,21 @@
 ## Schedule and Documentation Links:
 
 - Welcome! 👋
-- Name --
+- Jua --
+- Yukuan --
+- Tianchen --
+- Ran --
+- Amanda --
+- Sol --
+- Bairui --
 - BREAK
-- Name --
 - Seeha Park -- [iFeel](https://app.notion.com/p/Finals-Presentation-430ff69c6b35800b9706e83b6b5bddfe?v=3cfff69c6b35805f9690000cd851f3d1&source=copy_link) / [Latest Revisions](https://app.notion.com/p/Revisions-42fff69c6b358074aa13c8f53b667b94?v=3cfff69c6b35805f9690000cd851f3d1&source=copy_link) / [Semester Documentation](https://app.notion.com/p/3cfff69c6b3580d7bc73e44bdd6cff4d?v=3cfff69c6b35805f9690000cd851f3d1&source=copy_link)
+- Queena --
+- Sammy --
+- Joey --
+- Raven --
+- Jingyi --
+- Richard --
 - Thank you! 💜
 
 ## Guidelines
