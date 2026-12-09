@@ -17,7 +17,7 @@
 - Joey --
 - Raven --
 - Jingyi --
-- Richard --
+- Richard -- [the Repository of Consciousness, or Alaya](https://consciousness.dcdecisive.com/)
 - Thank you! 💜
 
 ## Guidelines
