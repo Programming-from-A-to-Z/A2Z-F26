@@ -17,7 +17,7 @@
 - Joey --
 - Raven --
 - Jingyi --[hand over hand] https://handoverhand.awisehorse.com/# | https://github.com/Jingyi-1013/Hand-over-hand.git
-- Richard --
+- Richard -- [the Repository of Consciousness, or Alaya](https://consciousness.dcdecisive.com/)
 - Thank you! 💜
 
 ## Guidelines
