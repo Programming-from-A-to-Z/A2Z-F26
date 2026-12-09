@@ -16,7 +16,7 @@
 - Sammy --
 - Joey --
 - Raven --
-- Jingyi --
+- Jingyi --[hand over hand] https://handoverhand.awisehorse.com/# | https://github.com/Jingyi-1013/Hand-over-hand.git
 - Richard --
 - Thank you! 💜
 
