@@ -3,7 +3,7 @@
 ## Schedule and Documentation Links:
 
 - Welcome! 👋
-- Jua --
+- Jua -- [In Case I Forget](https://app.notion.com/p/In-Case-I-Forget-Final-Project-4316da1aec6280ea9581f83b0d54cf1d)
 - Yukuan --
 - Tianchen --
 - Ran --
