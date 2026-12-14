@@ -14,7 +14,7 @@
 - Seeha Park -- [iFeel](https://app.notion.com/p/Finals-Presentation-430ff69c6b35800b9706e83b6b5bddfe?v=3cfff69c6b35805f9690000cd851f3d1&source=copy_link) / [Latest Revisions](https://app.notion.com/p/Revisions-42fff69c6b358074aa13c8f53b667b94?v=3cfff69c6b35805f9690000cd851f3d1&source=copy_link) / [Semester Documentation](https://app.notion.com/p/3cfff69c6b3580d7bc73e44bdd6cff4d?v=3cfff69c6b35805f9690000cd851f3d1&source=copy_link)
 - Queena --  [Paper Town](paper-town.vercel.app) /  [Documentation](https://paper-town.vercel.app/documentation.html)
 - Sammy --
-- Joey --
+- Joey -- [A Random Piece of Earth](https://tattered-aluminum-b15.notion.site/A-RANDOM-PIECE-OF-EARTH-432fe019f0a5808c980bdf2f3f6cf6b4?source=copy_link)
 - Raven --
 - Jingyi --[hand over hand](https://handoverhand.awisehorse.com/#) | https://github.com/Jingyi-1013/Hand-over-hand.git
 - Richard -- [the Repository of Consciousness, or Alaya](https://consciousness.dcdecisive.com/)
