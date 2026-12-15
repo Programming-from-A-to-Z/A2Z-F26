@@ -15,7 +15,7 @@
 - Queena --  [Paper Town](paper-town.vercel.app) /  [Documentation](https://paper-town.vercel.app/documentation.html)
 - Sammy --
 - Joey --
-- Raven --
+- Raven -- [Museum of Found & Finer Things](https://app.notion.com/p/A2Z-Final-Museum-Curator-43062d50410680019d04f5922e6c5287?source=copy_link)
 - Jingyi --[hand over hand](https://handoverhand.awisehorse.com/#) | https://github.com/Jingyi-1013/Hand-over-hand.git
 - Richard -- [the Repository of Consciousness, or Alaya](https://consciousness.dcdecisive.com/)
 - Thank you! 💜
