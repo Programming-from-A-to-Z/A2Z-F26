@@ -5,8 +5,8 @@
 - Welcome! 👋
 - Jua -- [In Case I Forget](https://app.notion.com/p/In-Case-I-Forget-Final-Project-4316da1aec6280ea9581f83b0d54cf1d)
 - Yukuan -- [Bu San](https://app.notion.com/p/FinalProject-Documentation-43570ff9c53880d980fad28f2d79db8b?source=copy_link)
-- Tianchen --
-- Ran --
+- Tianchen -- [A Song Dynasty Emperor Teaches You to Paint](https://comfortable-drink-522.notion.site/Blog-9-4229066e2c7880aca5f8e305c1a2a843?source=copy_link)
+- Ran -- [Letter Collector](https://github.com/Ran2116/final_project_a2z)
 - Amanda --
 - Sol --
 - Bairui --
@@ -15,7 +15,7 @@
 - Queena --  [Paper Town](paper-town.vercel.app) /  [Documentation](https://paper-town.vercel.app/documentation.html)
 - Sammy --
 - Joey --
-- Raven --
+- Raven -- [Museum of Found & Finer Things](https://app.notion.com/p/A2Z-Final-Museum-Curator-43062d50410680019d04f5922e6c5287?source=copy_link)
 - Jingyi --[hand over hand](https://handoverhand.awisehorse.com/#) | https://github.com/Jingyi-1013/Hand-over-hand.git
 - Richard -- [the Repository of Consciousness, or Alaya](https://consciousness.dcdecisive.com/)
 - Thank you! 💜
