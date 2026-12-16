@@ -4,7 +4,7 @@
 
 - Welcome! 👋
 - Jua -- [In Case I Forget](https://app.notion.com/p/In-Case-I-Forget-Final-Project-4316da1aec6280ea9581f83b0d54cf1d)
-- Yukuan --
+- Yukuan -- [Bu San](https://app.notion.com/p/FinalProject-Documentation-43570ff9c53880d980fad28f2d79db8b?source=copy_link)
 - Tianchen -- [A Song Dynasty Emperor Teaches You to Paint](https://comfortable-drink-522.notion.site/Blog-9-4229066e2c7880aca5f8e305c1a2a843?source=copy_link)
 - Ran -- [Letter Collector](https://github.com/Ran2116/final_project_a2z)
 - Amanda --
