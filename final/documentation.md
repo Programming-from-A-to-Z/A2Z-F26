@@ -7,7 +7,7 @@
 - Yukuan -- [Bu San](https://app.notion.com/p/FinalProject-Documentation-43570ff9c53880d980fad28f2d79db8b?source=copy_link)
 - Tianchen -- [A Song Dynasty Emperor Teaches You to Paint](https://comfortable-drink-522.notion.site/Blog-9-4229066e2c7880aca5f8e305c1a2a843?source=copy_link)
 - Ran -- [Letter Collector](https://github.com/Ran2116/final_project_a2z)
-- Amanda --
+- Amanda --[Doodle Planet](https://docs.google.com/presentation/d/1Lt18N4HNZg5Ymu8aciJygFLoSa6bRKv_mfx8cH-ICwc/edit?usp=drive_link)
 - Sol --
 - Bairui --
 - BREAK
